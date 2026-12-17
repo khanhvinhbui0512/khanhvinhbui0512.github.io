@@ -6,7 +6,7 @@
     <title>Vinh Khanh Bui</title>
     <meta
       name="description"
-      content="Personal academic homepage for Vinh Khanh Bui: research interests, publications, teaching experience, and CV."
+      content="Personal academic homepage for Vinh Khanh Bui, with research interests, publications, teaching, and education."
     >
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -14,7 +14,6 @@
     <main class="page">
       <aside class="sidebar" aria-label="Profile information">
         <div class="profile">
-          <p class="eyebrow">Researcher</p>
           <h1>Vinh Khanh Bui</h1>
           <p class="subtitle">
             AI Researcher at Center for AI Research (CAIR), VinUniversity.
@@ -26,7 +25,7 @@
             <span class="contact-icon" aria-hidden="true">@</span>
             <span>
               <strong>Email</strong>
-              khanhvinhbui0512@gmail.com
+              khanhvinhbui0512@<wbr>gmail.com
             </span>
           </a>
 
@@ -37,14 +36,14 @@
               khanhvinhbui0512
             </span>
           </a>
-          <a href="https://www.linkedin.com/in/b%C3%B9i-v%C4%A9nh-885064228/" target="_blank" rel="noreferrer">
+          <a href="https://www.linkedin.com/in/vinh-bui-885064228/" target="_blank" rel="noreferrer">
             <span class="contact-icon" aria-hidden="true">in</span>
             <span>
               <strong>LinkedIn</strong>
               Bui Vinh
             </span>
           </a>
-          <a class="primary-link" href="CV.pdf" target="_blank" rel="noreferrer">
+          <a href="CV.pdf" target="_blank" rel="noreferrer">
             <span class="contact-icon" aria-hidden="true">CV</span>
             <span>
               <strong>Curriculum Vitae</strong>
@@ -55,8 +54,10 @@
       </aside>
 
       <section class="content" aria-label="Academic profile">
-        <section class="intro">
-          <p class="eyebrow">About Me</p>
+        <section class="intro" aria-labelledby="about-title">
+          <div class="section-heading">
+            <h2 id="about-title">About Me</h2>
+          </div>
           <p>
             I earned my bachelor's degree in Computer Science and Engineering from
             Ho Chi Minh University of Technology, VNU-HCM, where I worked with
@@ -67,91 +68,106 @@
             <a href="https://tanmnguyen89.github.io/" target="_blank" rel="noreferrer">Tan Minh Nguyen</a>
             on the training dynamics and geometric structure of modern neural architectures.
           </p>
-          <p class="highlight-line">
-            I am currently <span>seeking Fall 2027 Ph.D. opportunities</span> in
-            Computer Science, particularly Theoretical Computer Science, and Applied
-            Mathematics. Please feel free to contact me if there is a suitable opening.
-          </p>
         </section>
 
         <section aria-labelledby="interests-title">
           <div class="section-heading">
-            <p class="eyebrow">Research Interests</p>
-            <h2 id="interests-title">Favorite Topics</h2>
+            <h2 id="interests-title">Research Interests</h2>
           </div>
           <div class="interest-panel">
             <ul class="topic-list">
               <li>Symmetry of Parameter Space</li>
               <li>Training Dynamics</li>
-              <li>Stochastic Process</li>
+              <li>Geometric Deep Learning</li>
+              <li>Theoretical Computer Science</li>
+              <li>Stochastic Processes</li>
               <li>Diffusion Models</li>
               <li>Convex Optimization</li>
-              <li>Geometric Deep Learning</li>
             </ul>
             <p>
               I want to develop rigorous theoretical tools for understanding modern
               machine learning systems, especially how architecture shapes parameter
               spaces, how gradient-based training creates invariant quantities and
               long-term dynamics, and how geometric structure helps explain redundancy,
-              connectivity, and generalization. I am also currently interested in stochastic processes and generative
-              models, especially diffusion models.
+              connectivity, and generalization. I am also interested in stochastic processes
+              and generative models, especially diffusion models.
             </p>
           </div>
         </section>
 
         <section aria-labelledby="publications-title">
           <div class="section-heading">
-            <p class="eyebrow">Selected Work</p>
             <h2 id="publications-title">Publications</h2>
           </div>
-          <ol class="publication-list">
+          <ul class="publication-list" role="list">
             <li>
-              <article>
-                <h3>Conservation Laws for Modern Neural Architectures</h3>
-                <p>Viet-Hoang Tran*, Vinh Khanh Bui*, Tan Lai Ngoc, Nam Nguyen, Tuan Quang Dam, Tan Minh Nguyen</p>
+              <article class="publication publication--spotlight">
+                <h3 id="conservation-title">Conservation Laws for Modern Neural Architectures</h3>
+                <p>Viet-Hoang Tran*, <strong>Vinh Khanh Bui*</strong>, Tan Lai Ngoc, Nam Nguyen, Tuan Quang Dam, Tan Minh Nguyen</p>
                 <footer>
-                  <span>ICML 2026 &middot; Spotlight &middot; Co-first Author</span>
-                  <a href="https://icml.cc/virtual/2026/poster/63008" target="_blank" rel="noreferrer">Paper</a>
+                  <div class="publication-meta">
+                    <span class="tag tag--venue">ICML 2026</span>
+                    <span class="tag tag--spotlight">Spotlight</span>
+                    <span class="tag tag--role">Co-first Author</span>
+                  </div>
+                  <a class="paper-link" href="https://icml.cc/virtual/2026/poster/63008" target="_blank" rel="noreferrer" aria-labelledby="conservation-link conservation-title">
+                    <span id="conservation-link">Paper</span> <span aria-hidden="true">↗</span>
+                  </a>
                 </footer>
               </article>
             </li>
             <li>
-              <article>
-                <h3>Functional Equivalence in Attention: A Comprehensive Study with Applications to Linear Mode Connectivity</h3>
-                <p>Viet-Hoang Tran, Khanh Vinh Bui, Van-Hoan Trinh, Tan Lai Ngoc, Tan Minh Nguyen</p>
+              <article class="publication">
+                <h3 id="attention-title">Functional Equivalence in Attention: A Comprehensive Study with Applications to Linear Mode Connectivity</h3>
+                <p>Viet-Hoang Tran, <strong>Khanh Vinh Bui</strong>, Van-Hoan Trinh, Tan Lai Ngoc, Tan Minh Nguyen</p>
                 <footer>
-                  <span>ICML 2026 &middot; Second Author</span>
-                  <a href="https://icml.cc/virtual/2026/poster/62983" target="_blank" rel="noreferrer">Paper</a>
+                  <div class="publication-meta">
+                    <span class="tag tag--venue">ICML 2026</span>
+                    <span class="tag tag--role">Second Author</span>
+                  </div>
+                  <a class="paper-link" href="https://icml.cc/virtual/2026/poster/62983" target="_blank" rel="noreferrer" aria-labelledby="attention-link attention-title">
+                    <span id="attention-link">Paper</span> <span aria-hidden="true">↗</span>
+                  </a>
                 </footer>
               </article>
             </li>
             <li>
-              <article>
-                <h3>On Linear Mode Connectivity of Mixture-of-Experts Architectures</h3>
-                <p>Viet-Hoang Tran*, Van-Hoan Trinh*, Khanh Vinh Bui*, Tan Minh Nguyen</p>
+              <article class="publication publication--oral">
+                <h3 id="moe-title">On Linear Mode Connectivity of Mixture-of-Experts Architectures</h3>
+                <p>Viet-Hoang Tran*, Van-Hoan Trinh*, <strong>Khanh Vinh Bui*</strong>, Tan Minh Nguyen</p>
                 <footer>
-                  <span>NeurIPS 2025 &middot; Oral &middot; Co-first Author</span>
-                  <a href="https://neurips.cc/virtual/2025/loc/san-diego/poster/118035" target="_blank" rel="noreferrer">Paper</a>
+                  <div class="publication-meta">
+                    <span class="tag tag--venue">NeurIPS 2025</span>
+                    <span class="tag tag--oral">Oral</span>
+                    <span class="tag tag--role">Co-first Author</span>
+                  </div>
+                  <a class="paper-link" href="https://neurips.cc/virtual/2025/loc/san-diego/poster/118035" target="_blank" rel="noreferrer" aria-labelledby="moe-link moe-title">
+                    <span id="moe-link">Paper</span> <span aria-hidden="true">↗</span>
+                  </a>
                 </footer>
               </article>
             </li>
             <li>
-              <article>
-                <h3>A Fusion Model for Precipitation Nowcasting from Radar and Satellite Images</h3>
-                <p>Le Hong Trang, Bui Khanh Vinh, Phan Thanh An, Pham Tran Vu</p>
+              <article class="publication">
+                <h3 id="nowcasting-title">A Fusion Model for Precipitation Nowcasting from Radar and Satellite Images</h3>
+                <p>Le Hong Trang, <strong>Bui Khanh Vinh</strong>, Phan Thanh An, Pham Tran Vu</p>
                 <footer>
-                  <span>MIWAI 2025 &middot; Second Author</span>
-                  <a href="https://dl.acm.org/doi/10.1007/978-981-95-4957-3_35" target="_blank" rel="noreferrer">Paper</a>
+                  <div class="publication-meta">
+                    <span class="tag tag--venue">MIWAI 2025</span>
+                    <span class="tag tag--role">Second Author</span>
+                  </div>
+                  <a class="paper-link" href="https://dl.acm.org/doi/10.1007/978-981-95-4957-3_35" target="_blank" rel="noreferrer" aria-labelledby="nowcasting-link nowcasting-title">
+                    <span id="nowcasting-link">Paper</span> <span aria-hidden="true">↗</span>
+                  </a>
                 </footer>
               </article>
             </li>
-          </ol>
+          </ul>
         </section>
 
         <section aria-labelledby="experience-title">
           <div class="section-heading">
-            <p class="eyebrow">Research</p>
-            <h2 id="experience-title">Experience</h2>
+            <h2 id="experience-title">Research Experience</h2>
           </div>
           <div class="timeline">
             <article>
@@ -159,7 +175,7 @@
                 <h3>AI Researcher</h3>
                 <p>Center for AI Research, VinUniversity</p>
               </div>
-              <time>Nov 2025 - Present</time>
+              <span class="entry-date"><time datetime="2025-11">Nov 2025</time> – Present</span>
               <p>
                 Conducting research on training dynamics and geometric structure in modern
                 architectures, including multi-head attention, mixture-of-experts, and transformers.
@@ -170,10 +186,10 @@
                 <h3>Undergraduate Research Assistant</h3>
                 <p>Institute of Mathematical and Computational Sciences, HCMUT, VNU-HCM</p>
               </div>
-              <time>Aug 2023 - May 2025</time>
+              <span class="entry-date"><time datetime="2023-08">Aug 2023</time> – <time datetime="2025-05">May 2025</time></span>
               <p>
                 Developed deep learning models for rainfall prediction in Southern Vietnam
-                using radar and satellite data.
+                using radar and satellite data, with support from the Nha Be Hydrometeorological Station.
               </p>
             </article>
           </div>
@@ -181,7 +197,6 @@
 
         <section aria-labelledby="teaching-title">
           <div class="section-heading">
-            <p class="eyebrow">Teaching</p>
             <h2 id="teaching-title">Teaching Experience</h2>
           </div>
           <div class="timeline">
@@ -190,7 +205,7 @@
                 <h3>Teaching Assistant</h3>
                 <p>Ho Chi Minh University of Technology, VNU-HCM</p>
               </div>
-              <time>Aug 2023 - Present</time>
+              <span class="entry-date"><time datetime="2023-08">Aug 2023</time> – Present</span>
               <p>
                 Assisted courses in Introduction to Computing, Programming Fundamentals,
                 Data Structures and Algorithms, and Natural Language Processing.
@@ -198,6 +213,41 @@
               <p>
                 Trained students for the Vietnam Mathematical Olympiad for University Students.
               </p>
+            </article>
+            <article>
+              <div>
+                <h3>Guest Lecturer in Mathematics</h3>
+                <p>Le Hong Phong High School for the Gifted, Ho Chi Minh City</p>
+              </div>
+              <span class="entry-date"><time datetime="2020-09">Sep 2020</time> – <time datetime="2024-09">Sep 2024</time></span>
+              <p>
+                Trained students for the Ho Chi Minh City Team Selection Test, the Vietnam
+                Mathematical Olympiad, and the Vietnam Mathematical Team Selection Test.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="education-title">
+          <div class="section-heading">
+            <h2 id="education-title">Education</h2>
+          </div>
+          <div class="timeline">
+            <article>
+              <div>
+                <h3>Bachelor’s Degree in Computer Science and Engineering</h3>
+                <p>Ho Chi Minh University of Technology, VNU-HCM</p>
+              </div>
+              <span class="entry-date"><time datetime="2020-08">Aug 2020</time> – <time datetime="2024-05">May 2024</time></span>
+              <p>CGPA 8.42/10.00</p>
+            </article>
+            <article>
+              <div>
+                <h3>High School Diploma</h3>
+                <p>Le Hong Phong High School for the Gifted</p>
+              </div>
+              <span class="entry-date"><time datetime="2017-08">Aug 2017</time> – <time datetime="2020-05">May 2020</time></span>
+              <p>Mathematics specialization · CGPA 9.8/10.0</p>
             </article>
           </div>
         </section>
